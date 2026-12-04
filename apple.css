@@ -142,10 +142,10 @@ nav li {
 }
 
 .latest-heading {
-    font-size: 38px;
+    font-size: 30px;
     font-weight: 600;
     text-align: left;
-    margin: 50px 5%;
+    margin-left: 130px;
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
@@ -156,7 +156,119 @@ nav li {
 }
 
 .choices {
-    color: #424245;
+    color: #707075;
+}
+
+
+/* Product horizontal slider */
+
+.product-slider {
+    display: flex;
+    gap: 24px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 20px 8% 35px;
+    scroll-padding-left: 8%;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar 
+
+.product-slider::-webkit-scrollbar {
+    display: none;
+}*/
+
+/* Individual product cards */
+
+.product-card {
+    flex: 0 0 380px;
+    height: 480px;
+
+    border-radius: 25px;
+    padding: 30px;
+
+    position: relative;
+    overflow: hidden;
+
+    scroll-snap-align: start;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+/* Card backgrounds */
+
+.iphone {
+    background: linear-gradient(135deg, #f6c5cb, #e99aaa);
+}
+
+.watch {
+    background: linear-gradient(135deg, #c9f2e9, #8ddbd7);
+}
+
+.macbook {
+    background: linear-gradient(135deg, #e8c9f2, #c6a6e8);
+}
+
+.ipad {
+    background: linear-gradient(135deg, #f8e7b6, #f3c9a2);
+}
+
+.iMac {
+    background: linear-gradient(135deg, #f29dca, #fec1da);
+}
+
+.TV {
+    background: linear-gradient(135deg, #dfe483, #c3c52e);
+}
+
+/* Product text */
+
+.product-card .new {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.product-card h2 {
+    font-size: 27px;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+.product-card p {
+    font-size: 16px;
+}
+
+/* Product images */
+
+.product-card img {
+    position: absolute;
+
+    width: 100%;
+    height: 260px;
+    transform: translate(-50%);
+    bottom: 0;
+    left: 50%;
+
+    object-fit: contain;
+    object-position: bottom center;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+    .product-card {
+        flex-basis: 85vw;
+        height: 420px;
+    }
+
+    .product-slider {
+        padding-left: 16px;
+        gap: 16px;
+    }
 }
 
 
