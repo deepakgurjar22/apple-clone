@@ -1,0 +1,170 @@
+/* basic settings */
+body {
+    margin: 0;
+    font-family: 'inter', sans-serif;
+    background-color: #f5f5f7;
+    /* pure page ka ek hi background */
+}
+
+/* navbar */
+nav {
+    background-color: #f5f5f7;
+    /* height: 44px;*/
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 44px;
+    margin: 0 auto;
+    /* beech mein laata hai */
+    padding: 0 30px;
+    /* 280px hata diya */
+    box-sizing: border-box;
+    /* padding width ke andar hi count hoti hai */
+    list-style: none;
+}
+
+nav li {
+    color: #1d1d1f;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.nav-icon {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+/* announcement bar */
+.announcement {
+    background-color: white;
+    text-align: center;
+    font-size: 15px;
+    padding: 12px 20px;
+    color: #000000;
+}
+
+.announcement a {
+    color: #0080ff;
+
+    text-decoration: none;
+
+}
+
+/* hero aur categories ka common container */
+.store-hero,
+.categories {
+    width: 84%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-left: 0px;
+    padding-right: 0px;
+    box-sizing: border-box;
+}
+
+/* hero section */
+.store-hero {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    /* logo hamesha beech mein */
+    align-items: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.store-hero h1 {
+    font-size: 80px;
+    margin: 0;
+    color: #7e1414;
+}
+
+.hero-logo img {
+    width: 130px;
+    height: 130px;
+}
+
+.hero-text {
+    text-align: right;
+    justify-self: end;
+    color: #7e1414;
+}
+
+.hero-text h2 {
+    font-size: 25px;
+    max-width: 280px;
+}
+
+.hero-text a {
+    display: block;
+    text-decoration: none;
+    color: #0080ff;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* categories */
+.categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.category {
+    flex: 1;
+    min-width: 0;
+}
+
+.categories img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.category p {
+    font-size: 14px;
+    color: #1d1d1f;
+    margin-top: 12px;
+    white-space: nowrap;
+}
+
+.latest-heading {
+    font-size: 38px;
+    font-weight: 600;
+    text-align: left;
+    margin: 50px 5%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.latest {
+    color: #6e001a;
+}
+
+.choices {
+    color: #424245;
+}
+
+
+footer {
+    width: 84%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 0;
+    font-size: 12px;
+    color: #6e6e73;
+}
